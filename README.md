@@ -35,6 +35,8 @@ The application leverages the analytical power of [GestaltMatcher](https://www.g
 and complements it with data from [PubCaseFinder](https://pubcasefinder.dbcls.jp/?lang=en) for HPO-based phenotypic analysis, offering a multi-modal
 approach to next-generation phenotyping.
 
+If you use NGPsuite in your research, please cite our preprint (see [References](#references)).
+
 ***NGPsuite, GestaltMatcher, PubCaseFinder, and external information sources are intended for research and educational purposes only***.
 
 ----
@@ -332,6 +334,9 @@ We would like to thank all participants and organizers of the [DBCLS BioHackatho
 * [Research Map Profile](https://researchmap.jp/misshie?lang=en)
 
 ## References
+### NGPsuite
+1. **NGPsuite**: Mishima, H., Hsieh, T.-C., Fujiwara, T., Takatsuki, T., & Yamaguchi, A. (2026). Privacy-aware on-premises facial analysis to assist rare genetic disease diagnosis: integrating the Mondo Disease Ontology into GestaltMatcher with NGPsuite. medRxiv. doi:[10.64898/2026.12.03.26369623](https://doi.org/10.64898/2026.12.03.26369623)
+
 ### GestaltMatcher
 1. **GestaltMatcher**: Hsieh, T.-C. et al. (2022). GestaltMatcher facilitates rare disease matching using facial phenotype descriptors. Nature Genetics, 54(3), 349-357. [https://www.nature.com/articles/s41588-021-01010-x](https://www.nature.com/articles/s41588-021-01010-x)
 2. **GestaltMatcher-Arc**: Hustinx, A. et al. (2023). Improving deep facial phenotyping for ultra-rare disorder verification using model ensembles. 2023 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV). doi:[10.1109/wacv56688.2023.00499](https://openaccess.thecvf.com/content/WACV2023/papers/Hustinx_Improving_Deep_Facial_Phenotyping_for_Ultra-Rare_Disorder_Verification_Using_Model_WACV_2023_paper.pdf)
